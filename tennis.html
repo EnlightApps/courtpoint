@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tennis score keeper for Apple Watch — CourtPoint</title>
+    <meta name="description" content="How CourtPoint keeps tennis score on Apple Watch: deuce and advantage, No-Ad, tiebreaks, best of 1, 3 or 5 sets, match tiebreak to 10, singles and doubles.">
+    <link rel="canonical" href="https://enlightapps.github.io/courtpoint/tennis.html">
+    <link rel="alternate" hreflang="en" href="https://enlightapps.github.io/courtpoint/tennis.html">
+    <link rel="alternate" hreflang="tr" href="https://enlightapps.github.io/courtpoint/tr/tennis.html">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #1a1a1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            padding: 2rem 1rem;
+            max-width: 640px;
+            margin: 0 auto;
+        }
+        h1 {
+            color: #c8e64a;
+            font-size: 1.6rem;
+            margin-bottom: 0.25rem;
+        }
+        .subtitle {
+            color: #999;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            color: #c8e64a;
+            font-size: 1.1rem;
+            margin-top: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+        h3 {
+            color: #f0f0f0;
+            font-size: 0.95rem;
+            margin-top: 1rem;
+            margin-bottom: 0.4rem;
+        }
+        p { margin-bottom: 0.75rem; }
+        ul {
+            margin: 0.5rem 0 0.75rem 1.25rem;
+        }
+        li { margin-bottom: 0.35rem; }
+        strong { color: #f0f0f0; }
+        a {
+            color: #c8e64a;
+            text-decoration: none;
+            overflow-wrap: anywhere;
+        }
+        a:hover { text-decoration: underline; }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 0.5rem 0 1rem;
+            font-size: 0.9rem;
+        }
+        th, td {
+            border: 1px solid #333;
+            padding: 0.4rem 0.6rem;
+            text-align: left;
+            vertical-align: top;
+        }
+        th { color: #f0f0f0; }
+        .shots {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            margin: 1rem 0 1.25rem;
+        }
+        .shots img {
+            width: calc((100% - 2rem) / 3);
+            max-width: 208px;
+            height: auto;
+            border-radius: 12px;
+        }
+        .badge { margin: 10px 0 1.25rem; }
+        .badge img { display: block; height: 40px; width: auto; }
+        .nav {
+            margin-top: 2rem;
+            padding-top: 1rem;
+            border-top: 1px solid #333;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+<h1>Tennis score keeper for Apple Watch</h1>
+<p class="subtitle">Swipe up when you win a point, swipe down when they do. CourtPoint counts the rest.</p>
+<p class="badge"><a href="https://apps.apple.com/app/id6805904897"><img src="badges/app-store-en.svg" alt="Download CourtPoint on the App Store" width="120" height="40"></a></p>
+<div class="shots"><img src="img/05_tennis_advantage.png" alt="A tennis game at advantage" width="208" height="248" loading="lazy"><img src="img/07_tennis_setup.png" alt="Setting up a tennis match" width="208" height="248" loading="lazy"></div>
+<h2>How CourtPoint counts tennis</h2>
+<ul>
+<li><strong>Points:</strong> 0, 15, 30, 40, game. At 40–40 it's deuce: win the next point for advantage and the one after for the game.</li>
+<li><strong>No-Ad (optional):</strong> at 40–40 the next point wins the game.</li>
+<li><strong>Sets:</strong> first to 6 games with a 2-game lead. At 6–6 a tiebreak starts.</li>
+<li><strong>Tiebreak:</strong> points count 0, 1, 2 and so on. First to 7 with a 2-point lead wins the set. The serve changes after the first point, then every two points.</li>
+<li><strong>Match length:</strong> best of 1, 3 or 5 sets.</li>
+<li><strong>Match tiebreak (optional):</strong> in a best of 3 or 5, a tiebreak to 10 with a 2-point lead replaces the deciding set. In a one-set match it's played at 6–6.</li>
+</ul>
+<h2>Serving</h2>
+<ul>
+<li>Choose who serves first before the match.</li>
+<li>The server is always on top, with a dot showing the side to serve from: R (right) or L (left), or D (deuce) and A (ad) if you turn on Classic labels.</li>
+<li>In doubles, CourtPoint keeps the serving order of all four players.</li>
+</ul>
+<h2>Reading the score</h2>
+<p>Your score is labelled ME and shown bigger and brighter. Set scores read your score first, so 6–4 means you won that set.</p>
+<p>Scored the wrong point? Swipe left, then swipe left again to undo it. To change the score directly, long-press and choose Adjust score.</p>
+<p>More about <a href="padel.html">padel</a>, <a href="pickleball.html">pickleball</a> and the <a href="faq.html">FAQ</a>.</p>
+<p class="badge"><a href="https://apps.apple.com/app/id6805904897"><img src="badges/app-store-en.svg" alt="Download CourtPoint on the App Store" width="120" height="40"></a></p>
+<div class="nav">
+    <a href="apple-watch.html">CourtPoint</a> · <a href="padel.html">Padel</a> · <a href="pickleball.html">Pickleball</a> · <a href="faq.html">FAQ</a> · <a href="support.html">Support</a> · <a href="index.html">Privacy Policy</a> · <a href="tr/tennis.html" lang="tr">Türkçe</a>
+</div>
+</body>
+</html>
