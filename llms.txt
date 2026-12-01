@@ -1,10 +1,10 @@
 # CourtPoint
 
-> CourtPoint keeps score for tennis, padel and pickleball on your Apple Watch. Swipe to score, undo mistakes and keep your match history. One purchase, no ads, no account.
+> CourtPoint keeps score for tennis, padel and pickleball on your Apple Watch. Swipe to score, undo mistakes and keep your match history. Free for 14 days, then a one-time unlock. No ads, no account.
 
 ## Apple Watch app
 
-- [CourtPoint for Apple Watch](https://enlightapps.github.io/courtpoint/apple-watch.html): CourtPoint keeps score for tennis, padel and pickleball on your Apple Watch. Swipe to score, undo mistakes and keep your match history. One purchase, no ads, no account.
+- [CourtPoint for Apple Watch](https://enlightapps.github.io/courtpoint/apple-watch.html): CourtPoint keeps score for tennis, padel and pickleball on your Apple Watch. Swipe to score, undo mistakes and keep your match history. Free for 14 days, then a one-time unlock. No ads, no account.
 - [Tennis score keeper app for Apple Watch](https://enlightapps.github.io/courtpoint/tennis.html): How to keep score in tennis with CourtPoint, the tennis score keeper for Apple Watch: deuce and advantage, No-Ad, tiebreaks, best of 1, 3 or 5 sets, singles and doubles.
 - [Padel score keeper app for Apple Watch](https://enlightapps.github.io/courtpoint/padel.html): How to count padel score with CourtPoint, the padel score app for Apple Watch: tennis scoring with optional Golden Point, tiebreaks, sets and the doubles serving order.
 - [Pickleball score keeper app for Apple Watch](https://enlightapps.github.io/courtpoint/pickleball.html): Pickleball score keeping on Apple Watch with CourtPoint: side-out scoring with server numbers and the 0-0-2 doubles start, or rally scoring, games to 11, 15 or 21.
